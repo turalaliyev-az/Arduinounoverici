@@ -87,23 +87,23 @@ void loop() {
   // Öncelik butonlarda
   if (up) {
     strcpy(cmd.direction, "up");
-    cmd.leftSpeed = 255;
-    cmd.rightSpeed = 255;
+    cmd.leftSpeed = 0;
+    cmd.rightSpeed = 0;
   } 
   else if (down) {
     strcpy(cmd.direction, "down");
-    cmd.leftSpeed = -255;
-    cmd.rightSpeed = -255;
+    cmd.leftSpeed = 0;
+    cmd.rightSpeed = 0;
   } 
   else if (left) {
     strcpy(cmd.direction, "left");
-    cmd.leftSpeed = -200;
-    cmd.rightSpeed = 200;
+    cmd.leftSpeed = -y;
+    cmd.rightSpeed = y;
   } 
   else if (right) {
     strcpy(cmd.direction, "right");
-    cmd.leftSpeed = 200;
-    cmd.rightSpeed = -200;
+    cmd.leftSpeed = y;
+    cmd.rightSpeed = -y;
   } 
   else if (analog) {
     strcpy(cmd.direction, "stop");
@@ -143,3 +143,46 @@ void loop() {
   }
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
