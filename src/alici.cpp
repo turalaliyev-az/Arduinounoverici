@@ -1,5 +1,4 @@
 
-/*
 #include <SPI.h>
 #include <nRF24L01.h>
 #include <RF24.h>
@@ -72,7 +71,6 @@ void loop() {
     setMotor(RightMotorF, RightMotorB, cmd.rightSpeed);
   }
 }
-*/
 
 
 
